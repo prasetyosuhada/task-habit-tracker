@@ -1,0 +1,10 @@
+# Internal implementation notes and local-only files
+.dev/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Environment files
+.env
+.env.*
