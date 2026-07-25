@@ -1,0 +1,19 @@
+[project]
+name = "task-habit-tracker-backend"
+version = "0.1.0"
+description = "Backend API for the Task & Habit Tracker project"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.32.0",
+    "sqlalchemy>=2.0.3",
+    "psycopg[binary]>=3.3.0,<3.4.0",
+    "pydantic>=2.9.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = false
