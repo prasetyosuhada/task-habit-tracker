@@ -1,4 +1,4 @@
-import os
+from app.env import get_env, get_int_env
 
-DATABASE_URL = os.getenv("DATABASE_URL")
-BACKEND_PORT = int(os.getenv("BACKEND_PORT"))
+DATABASE_URL = get_env("DATABASE_URL")
+BACKEND_PORT = get_int_env("BACKEND_PORT", 8000)
