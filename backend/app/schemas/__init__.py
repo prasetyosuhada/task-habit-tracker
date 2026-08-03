@@ -4,6 +4,11 @@ from app.schemas.habit import (
     HabitResponse,
     HabitUpdate,
 )
+from app.schemas.habit_log import (
+    HabitCheckInCreate,
+    HabitLogCreate,
+    HabitLogResponse,
+)
 from app.schemas.task import (
     TaskBase,
     TaskCreate,
@@ -22,4 +27,7 @@ __all__ = [
     "HabitCreate",
     "HabitUpdate",
     "HabitResponse",
+    "HabitCheckInCreate",
+    "HabitLogCreate",
+    "HabitLogResponse",
 ]
