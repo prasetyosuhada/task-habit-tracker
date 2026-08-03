@@ -1,3 +1,9 @@
+from app.schemas.habit import (
+    HabitBase,
+    HabitCreate,
+    HabitResponse,
+    HabitUpdate,
+)
 from app.schemas.task import (
     TaskBase,
     TaskCreate,
@@ -12,4 +18,8 @@ __all__ = [
     "TaskUpdate",
     "TaskStatusUpdate",
     "TaskResponse",
+    "HabitBase",
+    "HabitCreate",
+    "HabitUpdate",
+    "HabitResponse",
 ]
